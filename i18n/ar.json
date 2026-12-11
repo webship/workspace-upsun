@@ -1,0 +1,13 @@
+{
+  "Deploy the current branch (upsun push)…": "نشر الفرع الحالي (upsun push)…",
+  "Last 10 activities": "آخر 10 أنشطة",
+  "Link and environments": "الربط والبيئات",
+  "list failed": "فشل عرض القائمة",
+  "Most recent deploy log": "أحدث سجل نشر",
+  "Upsun": "Upsun",
+  "UPSUN": "UPSUN",
+  "Upsun API token": "رمز Upsun API المميز",
+  "What \"Get database & files\" and the environment lists use to reach Upsun from the dashboard: an API token from the Upsun console (My profile → API tokens). Not an Atlassian token.": "ما تستخدمه «Get database & files» وقوائم البيئات للوصول إلى Upsun من لوحة التحكم: رمز API مميز من وحدة تحكم Upsun (My profile → API tokens). ليس رمز Atlassian مميزًا.",
+  "Menu button name": "اسم زر القائمة",
+  "The name of this plugin's button on each site row, instead of the provider's, in each language if you like. Empty keeps the provider's name.": "اسم زر هذه الإضافة في كل صف موقع بدلًا من اسم المزوّد، بكل لغة إن شئت. يُبقي الحقل الفارغ اسم المزوّد."
+}
