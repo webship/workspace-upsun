@@ -5,3 +5,6 @@
 # console → My profile → API tokens. Not an Atlassian token (those start ATATT): Upsun refuses
 # them with a message that reads like an expiry. Injected only into Upsun jobs, never printed.
 cli_token: CHANGE_ME
+# The name of this plugin's menu button on a site row, instead of the provider's: one string, or one
+# per language, label: { en: Acme Cloud, ar: "سحابة أكمي" }. Empty keeps the provider's name.
+label: ""
