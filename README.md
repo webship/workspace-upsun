@@ -1,19 +1,25 @@
 # @webship.co/workspace-upsun
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship.co/workspace-upsun) · [GitHub](https://github.com/webship/workspace-upsun) · [Issues](https://github.com/webship/workspace-upsun/issues) · [Releases](https://github.com/webship/workspace-upsun/releases) · [Docs](https://webship.co/docs/webship-workspace/1.0.x/plugins/upsun) · [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x)
+<!-- links:end -->
+
 Upsun for the [Webship Workspace](https://github.com/webship/workspace) dashboard: the **UPSUN**
 menu on every site row (link, environments and live sites, activities, the deploy log, deploy, get
 database and files, branch and data), a live-site chip on the project card, "Link to Upsun" when a new folder
 is made, and the `upsun` CLI in the dashboard container with the host's session mounted in.
 
-## Use it
+## Install
 
 ```bash
 cd ~/workspace
-bash core/scripts/plugins.sh --require github:webship/workspace-upsun   # npm install into the dashboard
+bash core/scripts/plugins.sh --require @webship.co/workspace-upsun   # npm install into the dashboard
 bash core/scripts/plugins.sh --activate upsun                            # plugins.upsun in settings.yml
 bash core/scripts/plugins.sh --install upsun                             # scripts, commands, compose, theme
 bash core/scripts/plugins.sh --configure upsun                           # core/config/plugin.upsun.settings.yml
 ```
+
+Or the same steps with the core's command line, from the workspace: `webship-workspace plugin require upsun --with-needs`, then `plugin activate`, `plugin install` (and `plugin configure`) with the same name.
 
 The same four steps are buttons on the dashboard's **Settings → Plugins** page. `--install` is
 idempotent and says when the dashboard container needs `ddev restart` (it does the first time: the
